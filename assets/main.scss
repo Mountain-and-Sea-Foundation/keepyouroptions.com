@@ -285,26 +285,6 @@ textarea:focus-visible {
     color: $amber;
   }
 
-  h2 {
-    font-family: $font-mono;
-    font-size: 0.95rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: $ink;
-    margin-top: 3rem;
-    padding-top: 1.25rem;
-    position: relative;
-
-    &::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 2.5rem;
-      border-top: 1px solid $amber;
-    }
-  }
-
   p { margin: 0 0 1.3rem; }
 
   a {
