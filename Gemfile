@@ -6,3 +6,6 @@ gem "jekyll-sitemap", "~> 1.4"
 gem "jekyll-seo-tag", "~> 2.8"
 
 gem "webrick", "~> 1.8"
+
+# Ruby 3.4 no longer bundles bigdecimal; Liquid 4 needs it
+gem "bigdecimal"
