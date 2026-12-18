@@ -31,6 +31,10 @@ A few terms show up in nearly every conversation about options:
 
 Options exist for a handful of overlapping reasons: to speculate on price movement with less capital than buying shares outright, to generate income against stock you already hold, or to hedge a position against a downturn you're worried about. Each of those is really its own strategy with its own risk profile, which is why "options trading" as a phrase covers so much ground.
 
+**How I view Options Trading**
+
+I like to compare options trading with insurance. When you sell options, you act as the underwriter, accepting upfront cash in exchange for taking on a defined financial obligation if an adverse market move occurs. When you buy options, you act as the policyholder, paying a small, non-refundable upfront premium to cap your maximum loss while transferring catastrophic risk or upside potential to someone else.
+
 **Where This Series Goes From Here**
 
 Once the vocabulary settles, the natural next question is: what's the simplest way to actually use an option to make money from stock I already own? That's exactly where we're headed next, with covered calls.
