@@ -26,7 +26,7 @@ The appeal is straightforward: it turns a buy-and-hold position into something t
 
 The cost is upside. If the stock takes off well past your strike price, you don't participate in that extra gain. You've effectively capped your return in exchange for the income. Covered calls work best on stock you're comfortable holding for the long haul and don't expect to make an explosive short-term move.
 
-**How I view Covered Calls**
+**How I View Covered Calls**
 
 Selling a covered call is the reverse of traditional insurance. Rather than getting paid to absorb someone else's catastrophic loss, you are paid an upfront fee to insure the buyer against missing a stock rally, while I remain fully exposed to a crash in the stock I own.
 
