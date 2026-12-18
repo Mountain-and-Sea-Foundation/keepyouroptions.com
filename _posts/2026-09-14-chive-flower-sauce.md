@@ -13,7 +13,7 @@ That's the other kind of patience this blog is named for. Not every post here is
 
 ![A basket of fresh chive flowers, freshly cut](/assets/images/2026/09/chive-flower-sauce/fresh-chive-flowers.jpg)
 
-## Chive Flower Sauce
+**Chive Flower Sauce**
 
 **What you'll need**
 
