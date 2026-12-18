@@ -33,7 +33,7 @@ Options exist for a handful of overlapping reasons: to speculate on price moveme
 
 **How I view Options Trading**
 
-I like to compare options trading with insurance. When you sell options, you act as the underwriter, accepting upfront cash in exchange for taking on a defined financial obligation if an adverse market move occurs. When you buy options, you act as the policyholder, paying a small, non-refundable upfront premium to cap your maximum loss while transferring catastrophic risk or upside potential to someone else.
+I like to compare options trading with insurance. When I sell options, I act as the underwriter, accepting upfront cash in exchange for taking on a defined financial obligation if an adverse market move occurs. When I buy options, I act as the policyholder, paying a small, non-refundable upfront premium to cap my maximum loss while transferring catastrophic risk or upside potential to someone else.
 
 **Where This Series Goes From Here**
 

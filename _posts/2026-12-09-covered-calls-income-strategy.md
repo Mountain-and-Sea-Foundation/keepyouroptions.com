@@ -26,6 +26,13 @@ The appeal is straightforward: it turns a buy-and-hold position into something t
 
 The cost is upside. If the stock takes off well past your strike price, you don't participate in that extra gain. You've effectively capped your return in exchange for the income. Covered calls work best on stock you're comfortable holding for the long haul and don't expect to make an explosive short-term move.
 
+**How I view Covered Calls**
+
+Selling a covered call is the reverse of traditional insurance. Rather than getting paid to absorb someone else's catastrophic loss, you are paid an upfront fee to insure the buyer against missing a stock rally, while I remain fully exposed to a crash in the stock I own.
+
+Another way to look at covered calls is thinking of owning a rental property and signing a "rent-to-own" buyout agreement. I collect guaranteed upfront income today, keep full exposure if the property loses value, and cap my maximum profit if the price skyrockets.
+
+
 **Where This Series Goes From Here**
 
 Covered calls are about generating income on stock you're willing to part with. But what if your priority is the opposite, protecting a position you don't want to sell at all? That's the job of a protective put, which is next.
